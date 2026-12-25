@@ -1,0 +1,6 @@
+{
+  "name": "Cutline",
+  "description": "Precision Android video editor with trimming, draggable text overlays, audio mute, and real MP4 export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
